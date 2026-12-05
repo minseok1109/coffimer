@@ -3,7 +3,7 @@ import './globals.css';
 import { PostHogProvider } from './_components/PostHogProvider';
 import { Analytics } from '@vercel/analytics/next';
 import { Providers } from '@/lib/providers';
-import { AppBlockingOverlay } from './_components/AppBlockingOverlay';
+import { AppBlockingOverlayGate } from './_components/AppBlockingOverlayGate';
 export const metadata: Metadata = {
     metadataBase: new URL('https://www.coffimer.com'),
     title: 'Coffimer',
@@ -77,7 +77,7 @@ export default function RootLayout({ children }: Readonly<{ children: React.Reac
                     <PostHogProvider>{children}</PostHogProvider>
                 </Providers>
                 <Analytics />
-                <AppBlockingOverlay />
+                <AppBlockingOverlayGate />
             </body>
         </html>
     );
