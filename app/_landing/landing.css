@@ -1,0 +1,78 @@
+.landing-root {
+    background-color: #fbf8f4;
+    background-image: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='180' height='180'%3E%3Cfilter id='n'%3E%3CfeTurbulence type='fractalNoise' baseFrequency='0.9' numOctaves='2' stitchTiles='stitch'/%3E%3CfeColorMatrix values='0 0 0 0 0.11 0 0 0 0 0.07 0 0 0 0 0.06 0 0 0 0.05 0'/%3E%3C/filter%3E%3Crect width='100%25' height='100%25' filter='url(%23n)'/%3E%3C/svg%3E");
+    color: #1c1310;
+    font-feature-settings: 'tnum';
+    word-break: keep-all;
+    overflow-wrap: break-word;
+    -webkit-font-smoothing: antialiased;
+}
+
+.landing-root :where(h1, h2, h3) {
+    text-wrap: balance;
+}
+
+.grain-dark {
+    background-image: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='180' height='180'%3E%3Cfilter id='n'%3E%3CfeTurbulence type='fractalNoise' baseFrequency='0.9' numOctaves='2' stitchTiles='stitch'/%3E%3CfeColorMatrix values='0 0 0 0 0.95 0 0 0 0 0.92 0 0 0 0 0.88 0 0 0 0.04 0'/%3E%3C/filter%3E%3Crect width='100%25' height='100%25' filter='url(%23n)'/%3E%3C/svg%3E");
+}
+
+.scale-ticks {
+    background-image:
+        repeating-linear-gradient(to right, currentColor 0 1px, transparent 1px 48px),
+        repeating-linear-gradient(to right, currentColor 0 1px, transparent 1px 8px);
+    background-size:
+        100% 14px,
+        100% 7px;
+    background-position:
+        left bottom,
+        left bottom;
+    background-repeat: no-repeat;
+}
+
+.digit-window {
+    display: inline-block;
+    height: 1em;
+    line-height: 1;
+    overflow: hidden;
+}
+
+.digit-strip {
+    display: flex;
+    flex-direction: column;
+    transition: transform 420ms cubic-bezier(0.22, 1, 0.36, 1);
+    will-change: transform;
+}
+
+.digit-strip > span {
+    display: block;
+    height: 1em;
+}
+
+.water-fill {
+    transform-origin: left center;
+    transition: transform 900ms linear;
+}
+
+.faq-item summary::-webkit-details-marker {
+    display: none;
+}
+
+.faq-item[open] .faq-icon {
+    transform: rotate(45deg);
+}
+
+.scroll-row {
+    scrollbar-width: none;
+}
+
+.scroll-row::-webkit-scrollbar {
+    display: none;
+}
+
+@media (prefers-reduced-motion: reduce) {
+    .digit-strip,
+    .water-fill,
+    .faq-icon {
+        transition: none;
+    }
+}

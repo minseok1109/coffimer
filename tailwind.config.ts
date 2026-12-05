@@ -18,7 +18,29 @@ const config: Config = {
   			md: 'calc(var(--radius) - 2px)',
   			sm: 'calc(var(--radius) - 4px)'
   		},
+  		fontFamily: {
+  			pretendard: [
+  				'var(--font-ui)',
+  				'-apple-system',
+  				'BlinkMacSystemFont',
+  				'"Apple SD Gothic Neo"',
+  				'"Noto Sans KR"',
+  				'sans-serif'
+  			],
+  			editorial: ['var(--font-editorial)', 'serif'],
+  			numeric: ['var(--font-numeric)', 'ui-monospace', 'SFMono-Regular', 'monospace']
+  		},
   		colors: {
+  			espresso: '#8B4513',
+  			roast: '#1C1310',
+  			crema: '#F3EBE1',
+  			paper: '#FBF8F4',
+  			copper: '#C8742F',
+  			bean: {
+  				muted: '#6E5D52',
+  				soft: '#B9A898',
+  				line: '#E4D9CC'
+  			},
   			background: 'hsl(var(--background))',
   			foreground: 'hsl(var(--foreground))',
   			card: {
